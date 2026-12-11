@@ -59,4 +59,4 @@ Predicted Label: Virginica
 This project is licensed under the [MIT License](LICENSE).
 
 ## Author
-Developed by [Dain Jang](https://github.com/dain109)
+Developed by dain109(https://github.com/dain109)
